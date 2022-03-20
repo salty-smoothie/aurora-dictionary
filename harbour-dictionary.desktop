@@ -18,3 +18,6 @@ Name[sv]=Ordbok
 Name[pl]=Słownik
 Name[hu]=Szótár
 Name[zh_CN]=词典
+
+[X-Sailjail]
+Sandboxing=Disabled
