@@ -12,6 +12,9 @@
 # * date Author's Name <author's email> version-release
 # - Summary of changes
 
+* Thu Mar 24 2022 Mirian Margiani <mixosaurus+ichthyo@pm.me> 1.4.2-1
+- disabled Sailjail
+
 * Fri Dec 04 2020 ichthyosaurus 1.4.1
 - rebased on top of Wunderfitz 1.4 (to be merged upstream)
 - all-new app icon (color theme is inspired by the original Wunderfitz icon)
