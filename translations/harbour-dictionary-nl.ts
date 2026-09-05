@@ -549,7 +549,7 @@
     </message>
 </context>
 <context>
-    <name>harbour-dictionary</name>
+    <name>moe.smoothie.dictionary</name>
     <message>
         <source>Dictionaries</source>
         <translation>Woordenboeken</translation>

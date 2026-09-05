@@ -8,10 +8,6 @@
         <translation>About Dictionary</translation>
     </message>
     <message>
-        <source>By Sebastian J. Wolf</source>
-        <translation>By Sebastian J. Wolf</translation>
-    </message>
-    <message>
         <source>Credits</source>
         <translation>Credits</translation>
     </message>
@@ -22,10 +18,6 @@
     <message>
         <source>Sources on GitHub</source>
         <translation>Sources on GitHub</translation>
-    </message>
-    <message>
-        <source>Send E-Mail</source>
-        <translation>Send E-Mail</translation>
     </message>
     <message>
         <source>Open heinzelnisse.info</source>
@@ -58,6 +50,18 @@
     <message>
         <source>Dictionary was translated to several languages. Thanks to the contributors for making that happen!</source>
         <translation>Dictionary was translated to several languages. Thanks to the contributors for making that happen!</translation>
+    </message>
+    <message>
+        <source>Forked by ichthyosaurus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Originally by Sebastian J. Wolf</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Original sources on GitHub</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -549,7 +553,7 @@
     </message>
 </context>
 <context>
-    <name>harbour-dictionary</name>
+    <name>moe.smoothie.dictionary</name>
     <message>
         <source>Dictionaries</source>
         <translation type="unfinished">Dictionaries</translation>

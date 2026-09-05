@@ -35,7 +35,7 @@ DatabaseManager::DatabaseManager(QObject *parent) : QObject(parent) {
     connect(searchWorker, SIGNAL(searchCompleted(QString)), this, SLOT(handleSearchCompleted(QString)));
 
     database = QSqlDatabase::addDatabase("QSQLITE");
-    database.setDatabaseName("/usr/share/harbour-dictionary/db/heinzelliste.db");
+    database.setDatabaseName("/usr/share/moe.smoothie.dictionary/db/heinzelliste.db");
     dictionaryId = DictionaryModel::heinzelnisseId;
 
     if (!database.open()) {

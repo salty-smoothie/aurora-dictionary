@@ -119,7 +119,7 @@ QMap<QString,QString> DictCCImportWorker::getMetadata(QTextStream &inputStream) 
 
 void DictCCImportWorker::writeDictionary(QTextStream &inputStream, QMap<QString, QString> &metadata)
 {
-    QString databaseDirectory = getDirectory(QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + "/harbour-dictionary");
+    QString databaseDirectory = getDirectory(QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + "/moe.smoothie.dictionary");
     QString databaseFilePath = databaseDirectory + "/" + metadata.value("languages") + ".db";
     QSqlDatabase database = QSqlDatabase::addDatabase("QSQLITE", "connection" + metadata.value("languages"));
     database.setDatabaseName(databaseFilePath);
@@ -296,7 +296,7 @@ DictCCWord DictCCImportWorker::getDictCCWord(QString rawWord)
 
 QString DictCCImportWorker::getTempDirectory()
 {
-    QString tempDirectoryString = QStandardPaths::writableLocation(QStandardPaths::TempLocation) + "/harbour-dictionary";
+    QString tempDirectoryString = QStandardPaths::writableLocation(QStandardPaths::TempLocation) + "/moe.smoothie.dictionary";
     return getDirectory(tempDirectoryString);
 }
 

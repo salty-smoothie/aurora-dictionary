@@ -105,7 +105,7 @@ void DictionaryModel::initializeDatabases()
     availableDictionaries.append(heinzelnisseMetadata);
 
     QStringList nameFilter("*.db");
-    QString databaseDirectory = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + "/harbour-dictionary";
+    QString databaseDirectory = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + "/moe.smoothie.dictionary";
     QDir downloadDirectory(databaseDirectory);
     QStringList databaseFiles = downloadDirectory.entryList(nameFilter);
     QStringListIterator databaseFilesIterator(databaseFiles);
@@ -162,7 +162,7 @@ void DictionaryModel::deleteSelectedDictionary()
         selectDictionary(newIndex);
         QSqlDatabase databaseToDelete = QSqlDatabase::database("connection" + idToDelete);
         databaseToDelete.close();
-        QFile fileToDelete(QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + "/harbour-dictionary" + "/" + idToDelete + ".db");
+        QFile fileToDelete(QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + "/moe.smoothie.dictionary" + "/" + idToDelete + ".db");
         if (fileToDelete.remove()) {
             qDebug() << "Dictionary deleted: " + idToDelete;
             selectedIndex = newIndex;

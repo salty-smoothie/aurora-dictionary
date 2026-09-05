@@ -21,7 +21,7 @@
 #include <QtQuick>
 #endif
 
-#include <sailfishapp.h>
+#include <auroraapp.h>
 #include <QScopedPointer>
 #include <QQuickView>
 #include <QtQml>
@@ -37,8 +37,12 @@
 
 int main(int argc, char *argv[])
 {
-    QScopedPointer<QGuiApplication> app(SailfishApp::application(argc, argv));
-    QScopedPointer<QQuickView> view(SailfishApp::createView());
+    QScopedPointer<QGuiApplication> app(Aurora::Application::application(argc, argv));
+    app->setOrganizationName("moe.smoothie");
+    app->setApplicationName("dictionary");
+
+
+    QScopedPointer<QQuickView> view(Aurora::Application::createView());
 
     QQmlContext *ctxt = view.data()->rootContext();
     DictionaryModel dictionaryModel;
@@ -53,7 +57,8 @@ int main(int argc, char *argv[])
     CloudApi *cloudApi = curiosity.getCloudApi();
     ctxt->setContextProperty("cloudApi", cloudApi);
 
-    view->setSource(SailfishApp::pathTo("qml/harbour-dictionary.qml"));
+    view->setSource(Aurora::Application::pathToMainQml());
     view->show();
+    
     return app->exec();
 }

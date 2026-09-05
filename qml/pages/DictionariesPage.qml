@@ -36,8 +36,8 @@ Page {
 
     Notification {
         id: importNotification
-        appName: "Dictionary"
-        appIcon: "/usr/share/icons/hicolor/172x172/apps/harbour-dictionary.png"
+        // appName: "Dictionary"
+        // appIcon: "/usr/share/icons/hicolor/172x172/apps/harbour-dictionary.png"
     }
 
     Connections {

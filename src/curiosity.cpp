@@ -57,7 +57,7 @@ Curiosity::Curiosity(QObject *parent) : QObject(parent)
 
 QString Curiosity::getTemporaryDirectoryPath()
 {
-    return QStandardPaths::writableLocation(QStandardPaths::TempLocation) + "/harbour-dictionary";
+    return QStandardPaths::writableLocation(QStandardPaths::TempLocation) + "/moe.smoothie.dictionary";
 }
 
 void Curiosity::removeTemporaryFiles()

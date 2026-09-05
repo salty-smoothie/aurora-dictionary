@@ -1,6 +1,8 @@
 TEMPLATE = lib
+
 CONFIG += qt warn_on
 QT -= gui
+
 !win32:VERSION = 1.0.0
 TARGET = quazip
 
@@ -10,5 +12,5 @@ CONFIG(staticlib): DEFINES += QUAZIP_STATIC
 # Input
 include(quazip.pri)
 
-target.path=/usr/share/harbour-dictionary/lib
+target.path = /usr/share/moe.smoothie.dictionary/lib
 INSTALLS += target

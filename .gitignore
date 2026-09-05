@@ -37,3 +37,5 @@ Makefile*
 CMakeLists.txt.user
 
 src/cloudcredentials.h
+
+build

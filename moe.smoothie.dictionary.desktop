@@ -1,8 +1,9 @@
 [Desktop Entry]
 Type=Application
 X-Nemo-Application-Type=silica-qt5
-Icon=harbour-dictionary
-Exec=harbour-dictionary
+Icon=moe.smoothie.dictionary
+Exec=moe.smoothie.dictionary
+
 Name=Dictionary
 # translation example:
 # your app name in German locale (de)
@@ -18,6 +19,8 @@ Name[sv]=Ordbok
 Name[pl]=Słownik
 Name[hu]=Szótár
 Name[zh_CN]=词典
+Name[ru]=Словарь
 
-[X-Sailjail]
-Sandboxing=Disabled
+[X-Application]
+OrganizationName=moe.smoothie
+ApplicationName=dictionary
