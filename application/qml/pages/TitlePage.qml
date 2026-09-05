@@ -85,10 +85,10 @@ Page {
             currentIndex: tabBar.currentSelection
             Component.onCompleted: if (currentIndex === dictView.index) dictView.item.focusSearchField()
 
-            Connections {
-                target: curiosity
-                onUseCloudChanged: if (!useCloud) viewsSlideshow.currentIndex = dictView.index
-            }
+            // Connections {
+            //     target: curiosity
+            //     onUseCloudChanged: if (!useCloud) viewsSlideshow.currentIndex = dictView.index
+            // }
 
             Connections {
                 target: tabBar

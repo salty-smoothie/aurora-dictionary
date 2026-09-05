@@ -41,7 +41,6 @@ int main(int argc, char *argv[])
     app->setOrganizationName("moe.smoothie");
     app->setApplicationName("dictionary");
 
-
     QScopedPointer<QQuickView> view(Aurora::Application::createView());
 
     QQmlContext *ctxt = view.data()->rootContext();
@@ -49,8 +48,7 @@ int main(int argc, char *argv[])
     ctxt->setContextProperty("dictionaryModel", &dictionaryModel);
     ctxt->setContextProperty("heinzelnisseModel", &dictionaryModel.heinzelnisseModel);
     ctxt->setContextProperty("dictCCImporterModel", &dictionaryModel.dictCCImporterModel);
-    // ctxt->setContextProperty("versionNumber", QString("%1-%2").arg(APP_VERSION).arg(APP_RELEASE));
-    ctxt->setContextProperty("versionNumber", QString(APP_VERSION));
+    ctxt->setContextProperty("versionNumber", QString("%1-%2").arg(APP_VERSION).arg(APP_RELEASE));
 
     Curiosity curiosity;
     ctxt->setContextProperty("curiosity", &curiosity);

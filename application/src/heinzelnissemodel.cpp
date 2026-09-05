@@ -40,11 +40,12 @@ HeinzelnisseModel::HeinzelnisseModel(QObject *parent) : QAbstractListModel(paren
 }
 
 QVariant HeinzelnisseModel::data(const QModelIndex &index, int role) const {
-    if(!index.isValid()) {
+    if(!index.isValid() || index.row() >= resultList->size())
         return QVariant();
-    }
+    
     if(role == Qt::DisplayRole) {
         HeinzelnisseElement* resultElement = resultList->value(index.row());
+
         QMap<QString,QVariant> resultMap;
         resultMap.insert("wordLeft", QVariant(resultElement->getWordLeft()));
         resultMap.insert("wordRight", QVariant(resultElement->getWordRight()));
@@ -55,8 +56,10 @@ QVariant HeinzelnisseModel::data(const QModelIndex &index, int role) const {
         resultMap.insert("otherLeft", QVariant(resultElement->getOtherLeft()));
         resultMap.insert("otherRight", QVariant(resultElement->getOtherRight()));
         resultMap.insert("clipboardText", QVariant(resultElement->getClipboardText()));
+
         return QVariant(resultMap);
     }
+
     return QVariant();
 }
 

@@ -21,7 +21,7 @@ database.path = /usr/share/$${app_name}
 images.files = images
 images.path = /usr/share/$${app_name}
 
-INSTALLS += db images
+INSTALLS += database images
 
 DISTFILES += \
     images/*.png \
